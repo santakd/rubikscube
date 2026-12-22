@@ -35,6 +35,9 @@ A Rubik’s Cube has about **43 quintillion** possible states. You cannot brute-
 
 Instead of trying to solve the cube in one massive leap, the algorithm breaks the problem down into two smaller, highly optimized steps:
 
+![Cube Notation](https://github.com/santakd/rubikscube/blob/main/cubenotation.png)
+ 
+
 **Phase 1: "Restrict the move set"**
 Normally, you can turn any face 90 degrees: `U, D, L, R, F, B`. 
 In Phase 1, the algorithm looks for a sequence of moves to get the cube into a specific mathematical subgroup (a restricted state). In this state:
